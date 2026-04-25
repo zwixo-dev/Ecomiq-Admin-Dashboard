@@ -1,9 +1,30 @@
-import React from 'react'
+import {
+  KanbanComponent,
+  ColumnsDirective,
+  ColumnDirective,
+} from "@syncfusion/ej2-react-kanban";
 
-const Kanban = () => {
+import { kanbanData, kanbanGrid } from "../data/dummy";
+import { Header } from "../components";
+
+function Kanban() {
   return (
-    <div>Kanban</div>
-  )
+    <div className="m-2 md:m-10 mt-24 p-2 md:p-10 bg-white rounded-3xl drop-shadow-xs border border-[#0809081b]">
+      <Header category="App" title="Kanban" />
+      <KanbanComponent
+        id="kanban"
+        dataSource={kanbanData}
+        keyField="Status"
+        cardSettings={{ contentField: "Summary", headerField: "Id" }}
+      >
+        <ColumnsDirective>
+          {kanbanGrid.map((item, index) => (
+            <ColumnDirective key={item.keyField} {...item} />
+          ))}
+        </ColumnsDirective>
+      </KanbanComponent>
+    </div>
+  );
 }
 
-export default Kanban
+export default Kanban;
