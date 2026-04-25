@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap');
+    @import "tailwindcss";
+
+body{
+    margin: 0;
+    padding:0;
+    font-family: "Open Sans", sans-serif;
+    /* background-color: rgba(128, 128, 128, 0.088); */
+     /* drop-shadow-xs border border-[#0809081b] */
+}
+
+@theme {
+  /* Fonts */
+  --font-display: "Open Sans", sans-serif;
+  --font-body: "Open Sans", sans-serif;
+
+  /* Font Sizes */
+  --text-14: 14px;
+
+  /* Background Colors */
+  --color-main-bg: #FAFBFB;
+  --color-main-dark-bg: #20232A;
+  --color-secondary-dark-bg: #33373E;
+  --color-light-gray: #F7F7F7;
+  --color-half-transparent: rgba(0, 0, 0, 0.5);
+
+  /* Border Colors */
+  --color-color: rgba(0, 0, 0, 0.1);
+
+  /* Custom Widths */
+  --spacing-400: 400px;
+  --spacing-760: 760px;
+  --spacing-780: 780px;
+  --spacing-800: 800px;
+  --spacing-1000: 1000px;
+  --spacing-1200: 1200px;
+  --spacing-1400: 1400px;
+
+  /* Custom Heights */
+  --spacing-80: 80px;
+
+  /* Background Images */
+  --background-image-hero-pattern: url("./src/data/welcome-bg.svg");
+}
+
+/* For Dark Mode Support */
+@custom-variant dark (&:where(.dark, .dark *));
