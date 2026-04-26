@@ -12,7 +12,24 @@ const initialState = {
 export const ContextProvider = ({ children }) => {
     const [activeMenu, setActiveMenu] = useState(true);
     const [isClicked, setIsClicked] = useState(initialState);
-    const [screenSize, setscreenSize] = useState(undefined)
+    const [screenSize, setscreenSize] = useState(undefined);
+
+//   const { setColor, setMode, currentMode, currentColor, setThemeSettings } = useStateContext();
+    const [currentColor, setcurrentColor] = useState("#03C9D7");
+    const [currentMode, setcurrentMode] = useState("Light");
+    const [themeSettings, setThemeSettings] = useState(false);
+
+    const setMode = (e)=>{
+        setcurrentMode(e.target.value);
+        localStorage.setItem("themeMode", e.target.value);
+        setThemeSettings(false);
+    }
+
+    const setColor = (color)=>{
+        setcurrentColor(color);
+        localStorage.setItem("colorMode", color);
+        setThemeSettings(false);
+    }
 
     const handleClick = (click) =>{
         setIsClicked({...initialState, [click]:true});
@@ -28,7 +45,12 @@ export const ContextProvider = ({ children }) => {
                 setIsClicked,
                 handleClick,
                 screenSize, 
-                setscreenSize
+                setscreenSize,
+                currentColor, setcurrentColor,
+                currentMode, setcurrentMode,
+                themeSettings, setThemeSettings,
+                setMode,
+                setColor
             }
             } 
         >
