@@ -29,7 +29,7 @@ const NavButton = ({ title, customFunc, icon, color, dotColor }) => (
 
 function Navbar() {
 
-  const { activeMenu, setActiveMenu, isClicked, setIsClicked, handleClick, screenSize, setscreenSize } = useStateContext();
+  const { activeMenu, setActiveMenu, isClicked, setIsClicked, handleClick, screenSize, setscreenSize, currentColor } = useStateContext();
 
   useEffect(() => {
     const handleResize = () => setscreenSize
@@ -57,7 +57,7 @@ function Navbar() {
       <NavButton
         title="Menu"
         customFunc={() => setActiveMenu((prvsActiveMenu) => !prvsActiveMenu)}
-        color="blue"
+        color={currentColor}
         icon={<AiOutlineMenu />}
       />
 
@@ -65,7 +65,7 @@ function Navbar() {
         <NavButton
           title="Cart"
           customFunc={() => handleClick("cart")}
-          color="blue"
+          color={currentColor}
           icon={<FiShoppingCart />}
         />
 
@@ -73,7 +73,7 @@ function Navbar() {
           title="Chat"
           customFunc={() => handleClick("chat")}
           dotColor="#03C9D7"
-          color="blue"
+          color={currentColor}
           icon={<BsChatLeft />}
         />
 
@@ -81,7 +81,7 @@ function Navbar() {
           title="Notifications"
           customFunc={() => handleClick("notification")}
           dotColor="#03C9D7"
-          color="blue"
+          color={currentColor}
           icon={<RiNotification3Line />}
         />
 
