@@ -1,8 +1,14 @@
-import React from 'react'
 
-const Line = () => {
+import { Header, LineChart } from '../../components';
+
+function Line() {
   return (
-    <div>Line</div>
+    <div className="m-4 md:m-10 mt-24 p-10 bg-white dark:bg-main-bg rounded-3xl">
+      <Header category="Line" title="Inflation Rate" />
+      <div className="w-full">
+        <LineChart />
+      </div>
+    </div>
   )
 }
 
