@@ -8,7 +8,7 @@ import { links } from "../data/dummy";
 
 function Sidebar() {
 
-  const {activeMenu , setActiveMenu, screenSize} = useStateContext();
+  const {activeMenu , setActiveMenu, screenSize, currentColor} = useStateContext();
 
   const handleCloseSideBar = () => {
     if(activeMenu &&screenSize<=900 ){
@@ -55,6 +55,9 @@ function Sidebar() {
                     key={link.name}
                     to={`${link.name}`}
                     onClick={handleCloseSideBar}
+                     style={({ isActive }) => ({
+                      backgroundColor: isActive ? currentColor : '',
+                    })}
                     className={({ isActive }) => {
                       return isActive ? activeLink : normalLink;
                     }}
