@@ -1,16 +1,23 @@
-# React + Vite
+# Ecomiq
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Ecomiq is a modern eCommerce admin dashboard built with JavaScript and React. It is designed to help you manage your online store efficiently through a clean and user-friendly interface.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Product management  
+- Earnings and sales tracking  
+- Customer management  
+- Employee management (optional)  
+- Order management  
 
-## React Compiler
+## Productivity Tools
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Calendar to organize your schedule  
+- Kanban board to track tasks and workflow  
+- Built-in editor for writing notes  
 
-## Expanding the ESLint configuration
+## Analytics
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Ecomiq includes interactive charts and data visualization powered by Syncfusion UI, helping you analyze your store performance easily.
+
+<img src="./public/chart.png" >
