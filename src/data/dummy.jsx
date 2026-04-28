@@ -263,7 +263,7 @@ export const barCustomSeries = [
     dataSource: barChartData[0],
     xName: 'x',
     yName: 'y',
-    name: 'Gold',
+    name: 'USA',
     type: 'Column',
     marker: {
       dataLabel: {
@@ -277,7 +277,7 @@ export const barCustomSeries = [
     dataSource: barChartData[1],
     xName: 'x',
     yName: 'y',
-    name: 'Silver',
+    name: 'England',
     type: 'Column',
     marker: {
       dataLabel: {
@@ -291,7 +291,7 @@ export const barCustomSeries = [
     dataSource: barChartData[2],
     xName: 'x',
     yName: 'y',
-    name: 'Bronze',
+    name: 'India',
     type: 'Column',
     marker: {
       dataLabel: {
