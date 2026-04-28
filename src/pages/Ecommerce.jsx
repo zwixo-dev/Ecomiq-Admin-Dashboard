@@ -19,7 +19,7 @@ function Ecommerce() {
           <div className="flex justify-between items-center">
             <div>
               <p className="font-bold text-gray-400">Earning</p>
-              <p className="text-2xl">100.000.00 $</p>
+              <p className="text-2xl">$100.000.00</p>
             </div>
           </div>
           {/* button */}
