@@ -10,7 +10,7 @@ function Bar(){
 
   return (
     <div className="m-4 md:m-10 mt-24 p-10 bg-white dark:bg-main-bg rounded-3xl">
-      <Header category="Bar" title="Olympic Medal Counts - RIO" />
+      <Header category="Bar" title="Most consuming countries" />
       <div className=" w-full">
         <ChartComponent
           id="charts"
